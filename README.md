@@ -1,68 +1,69 @@
-<!-- ## Hey there👋, I'm [Soham Dixit!](https://soham-dixit.github.io) -->
-## Hey there👋, I'm Soham Dixit!
+<div align="center">
 
-#### Software Engineer @ Barclays 💼 | Ex-TomTom & Veritas Technologies 🔧 | 3 x Smart India Hackathon Winner 🏆 | Singapore-India Hackathon 2023 Finalist 🇮🇳 | GSoC 🌱 | ETHIndia 2023 🎖️
+# Soham Dixit
 
-## 💼 Experience
+**Software Engineer**
 
-- **Barclays** — Software Engineer - BA4
-- **TomTom** — Software Engineer Intern
-- **Veritas Technologies** — Project Trainee
+Building reliable backend systems and shipping products end to end.
 
-## 👨‍💻 Tech Stack
+<a href="https://www.linkedin.com/in/soham-dixit"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-soham--dixit-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="mailto:sohamddixit@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-sohamddixit@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://twitter.com/iSohamDixit"><img alt="Twitter" src="https://img.shields.io/badge/Twitter-@iSohamDixit-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"></a>
 
-<p align="center">
-  💻 &nbsp;
-  <img alt="C" src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white">
-  <img alt="C++" src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
-  <img alt="Java" src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white">
-  <img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white">
-  <br><br>
-  🌐 &nbsp;
-  <img alt="JavaScript" src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E">
-  <img alt="Node.js" src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white">
-  <img alt="Express.js" src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB">
-  <img alt="Flask" src="https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white">
-  <br><br>
-  📱 &nbsp;
-  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white">
-  <br><br>
-  🛢 &nbsp;
-  <img alt="MySQL" src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white">
-  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white">
-  <br><br>
-  ☁️ &nbsp;
-  <img alt="AWS" src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white">
-  <img alt="Azure" src="https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white">
-  <img alt="Firebase" src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase">
-  <img alt="Netlify" src="https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7">
-  <br><br>
-  ⚙️ &nbsp;
-  <img alt="Git" src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white">
-  <img alt="GitHub" src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white">
-  <br><br>
-  🔧 &nbsp;
-  <img alt="Visual Studio Code" src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white">
-  <img alt="Android Studio" src="https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white">
-</p>
+</div>
 
-## 🏆 Achievements
+---
 
-- Smart India Hackathon (SIH) 2024 — Winner, Software Edition (Team Leader)
-- Smart India Hackathon (SIH) 2023 — Winner, Software Edition (Team Leader)
-- Smart India Hackathon (SIH) 2022 — Winner, Software Edition (Tech Lead)
-- Singapore-India Hackathon 2023 — Finalist & Team Leader
-- TIAA AI Hackathon 2024 — Second Runner Up (out of 16 teams)
-- Finalist in 10+ Hackathons
-- Google Summer of Code 2025
+## About
 
-## 📱 Connect with me
+Software Engineer based in Pune, India. I work mostly on Java backends and have a long record of building products in hackathons: a three-time Smart India Hackathon winner and a Google Summer of Code 2025 contributor. Outside work I build full-stack and AI-powered apps, from idea to production.
 
-<p align="center">
-<!-- <a href="https://soham-dixit.github.io"><img alt="Website" src="https://img.shields.io/badge/Website-soham&#150dixit.github.io-blue?style=flat-square&logo=google-chrome"></a> -->
-<a href="https://www.linkedin.com/in/soham-dixit"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Soham%20Dixit-blue?style=flat-square&logo=linkedin"></a>
-<a href="mailto:sohamddixit@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-sohamddixit@gmail.com-blue?style=flat-square&logo=gmail"></a>
-<a href="https://twitter.com/iSohamDixit"><img alt="Twitter" src="https://img.shields.io/badge/Twitter-@iSohamDixit-blue?style=flat-square&logo=twitter"></a><br>
-<!-- <a href="https://www.buymeacoffee.com/sohamdixit" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 40px !important;width: 190x !important;" ></a> -->
-</p>
+## Experience
+
+| Company | Role |
+|---|---|
+| **Barclays** | Software Engineer |
+| **TomTom** | Software Engineer Intern |
+| **Veritas Technologies** | Project Trainee |
+
+## Featured Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**WedSetu**](https://wedsetu.com) | AI WhatsApp bot and dashboard for wedding planners | FastAPI, React, PostgreSQL, WhatsApp Cloud API |
+| [**FashionKart**](https://github.com/soham-dixit/FashionKart) | Fashion e-commerce web app | React, Node.js, Python, JavaScript |
+| **Bharat Udyog** | Export logistics platform for India Post, a Smart India Hackathon winner | MERN, Flutter, FastAPI, Gemini |
+| [**Aapka Aadhaar**](https://github.com/soham-dixit/mobile-operator-booking-platform) | Mobile operator booking platform | Flutter, Dart |
+
+More on my [repositories page](https://github.com/soham-dixit?tab=repositories).
+
+## Tech Stack
+
+| | |
+|---|---|
+| **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
+| **Backend** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=nodedotjs&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) |
+| **Frontend / Mobile** | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Google Maps SDK](https://img.shields.io/badge/Google_Maps_SDK-4285F4?style=flat-square&logo=googlemaps&logoColor=white) |
+| **Data** | ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=databricks&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
+| **Cloud / DevOps** | ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white) ![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| **AI / LLM** | ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black) |
+
+## Achievements
+
+| | |
+|---|---|
+| 🏆 **Smart India Hackathon 2024** | Winner, Software Edition (Team Leader) |
+| 🏆 **Smart India Hackathon 2023** | Winner, Software Edition (Team Leader) |
+| 🏆 **Smart India Hackathon 2022** | Winner, Software Edition (Tech Lead) |
+| 🇸🇬 **Singapore-India Hackathon 2023** | Finalist and Team Leader |
+| 🥉 **TIAA AI Hackathon 2024** | Second Runner Up, out of 16 teams |
+| 🌱 **Google Summer of Code 2025** | Open source contributor, OpenStreetMap (Every Door) |
+| 🎖️ **Hackathons** | Finalist in 10+ |
+
+---
+
+<div align="center">
+
+Open to new opportunities
+
+</div>
